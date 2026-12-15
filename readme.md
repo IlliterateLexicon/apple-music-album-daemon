@@ -1,4 +1,4 @@
-# apple-music-artist-spider
+# apple-music-album-daemon
 
 ## arguments
 - you can pass `userToken`, `delay`, and `loop` as shell variables to the daemon
