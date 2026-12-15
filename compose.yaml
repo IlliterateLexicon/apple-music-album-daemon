@@ -4,4 +4,4 @@ services:
     build: .
     network_mode: host
     volumes: [ ./spider/:/root/ ]
-    environment: [ userToken, delay=3, loop=30  ]
+    environment: [ userToken, delay=3, loop=10  ]
